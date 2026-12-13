@@ -1,0 +1,15 @@
+IMPORTANT: To prevent development hot reloads interrupting video playback, do not present the site with `npm run dev`.
+
+On the main laptop, open PowerShell in this project folder and run:
+
+1. Stop any running Next.js server with Ctrl+C.
+2. npm run build
+3. npm run start:lan
+
+Keep this terminal open. On the main laptop open http://localhost:3000 . On another laptop on the same Wi-Fi open http://192.168.137.1:3000 .
+
+`npm run dev` is only for active coding. It enables Fast Refresh/HMR and can reload pages when the development watcher detects file changes. `allowedDevOrigins` in next.config.ts only removes the LAN development-origin warning; it does not disable Fast Refresh.
+
+The source code contains no setInterval, setTimeout, router.refresh, location.reload, or forced history navigation. If the production server still reloads, check browser extensions, Windows sleep/network interruptions, and the browser DevTools Network panel for repeated document requests. If only video playback stops without a document request, inspect the media request status and MP4 codec/range support.
+
+This archive intentionally excludes node_modules, .next, and large MP4 files. Keep your existing videos in public/media/local/videos/ and run `npm install` only if dependencies are missing.

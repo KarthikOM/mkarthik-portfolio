@@ -1,0 +1,37 @@
+EXISTING VIDEO FILES
+====================
+
+public/media/local/videos/
+the-power-of-ramayana.mp4
+sour-grapes.mp4
+monkey-and-two-cats.mp4
+metal-heart-rising.mp4
+lion-and-the-mouse.mp4
+
+NEW VIDEO FILES TO ADD
+======================
+
+public/media/local/videos/
+fizz-soda-ad.mp4
+fizz-soda-ad-2.mp4
+metal-heart-rising-version-2.mp4
+hare-vs-tortoise.mp4
+
+EXISTING POSTER IMAGES
+======================
+
+public/media/local/posters/
+the-power-of-ramayana.jpg
+sour-grapes.jpg
+monkey-and-two-cats.jpg
+metal-heart-rising.jpg
+lion-and-the-mouse.jpg
+fizz-soda-ad.png
+fizz-soda-ad-2.png
+
+POSTER IMAGES TO ADD LATER (OPTIONAL)
+=====================================
+
+public/media/local/posters/
+metal-heart-rising-version-2.jpg
+hare-vs-tortoise.jpg

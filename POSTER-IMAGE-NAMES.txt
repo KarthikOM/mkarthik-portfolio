@@ -1,0 +1,15 @@
+M. KARTHIK PORTFOLIO — POSTER IMAGE FILE NAMES
+
+Folder: public/media/local/posters/
+
+1. The Power of Ramayana: the-power-of-ramayana.jpg
+2. Sour Grapes: sour-grapes.jpg
+3. Monkey and Two Cats: monkey-and-two-cats.jpg
+4. Metal Heart Rising: metal-heart-rising.jpg
+5. Lion and the Mouse: lion-and-the-mouse.jpg
+6. Fizz Soda Ad: fizz-soda-ad.png
+7. Fizz Soda Ad 2: fizz-soda-ad-2.png
+8. Metal Heart Rising – Version 2: metal-heart-rising-version-2.jpg (add when ready)
+9. Hare vs Tortoise: hare-vs-tortoise.jpg (add when ready)
+
+Clothing Store and VAIBA CRAFTS are website projects; poster images are optional for them.

@@ -1,0 +1,36 @@
+M. KARTHIK PORTFOLIO — UPDATED PROJECT MEDIA FILE NAMES
+
+VIDEO FOLDER: public/media/local/videos/
+
+Existing videos (keep these filenames):
+the-power-of-ramayana.mp4
+sour-grapes.mp4
+monkey-and-two-cats.mp4
+metal-heart-rising.mp4
+lion-and-the-mouse.mp4
+
+New videos to add:
+fizz-soda-ad.mp4
+fizz-soda-ad-2.mp4
+metal-heart-rising-version-2.mp4
+hare-vs-tortoise.mp4
+
+POSTER FOLDER: public/media/local/posters/
+
+Existing posters:
+the-power-of-ramayana.jpg
+sour-grapes.jpg
+monkey-and-two-cats.jpg
+metal-heart-rising.jpg
+lion-and-the-mouse.jpg
+
+Fizz Soda posters already included in this project:
+fizz-soda-ad.png
+fizz-soda-ad-2.png
+
+New posters you can add later (optional until available):
+metal-heart-rising-version-2.jpg
+hare-vs-tortoise.jpg
+
+The Clothing Store and VAIBA CRAFTS are website projects, not video projects.
+Their live website URLs have not been supplied yet. Add websiteUrl to each entry in lib/projects.ts when those links are ready.

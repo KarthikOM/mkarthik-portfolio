@@ -1,0 +1,17 @@
+M. KARTHIK PORTFOLIO — VIDEO FILE NAMES
+
+Folder: public/media/local/videos/
+
+1. The Power of Ramayana: the-power-of-ramayana.mp4
+2. Metal Heart Rising: metal-heart-rising.mp4
+3. Metal Heart Rising – Version 2: metal-heart-rising-version-2.mp4
+4. Fizz Soda Ad: fizz-soda-ad.mp4
+5. Fizz Soda Ad 2: fizz-soda-ad-2.mp4
+6. Hare vs Tortoise: hare-vs-tortoise.mp4
+7. Sour Grapes: sour-grapes.mp4
+8. Lion and the Mouse: lion-and-the-mouse.mp4
+9. Monkey and Two Cats: monkey-and-two-cats.mp4
+
+Clothing Store and VAIBA CRAFTS are website projects, not video projects.
+All nine film/ad projects use the same individual project page and video player.
+Do not rename files unless you also update the matching entry in lib/projects.ts.
